@@ -1,4 +1,4 @@
-# 🍽️ CraveNest — Restaurant App FULL STACK (Assignment #02)
+# 🍽️ CraveNest — Restaurant App FULL STACK (ALL assignments)
 
 CraveNest is a restaurant application developed using React Native (Expo), Node.js, Express.js, and MongoDB. The application allows customers to explore food items, browse different food categories, manage their favorites, add items to their cart, and place food orders. It also includes table reservation functionality and a backend API for managing restaurant data.
 
