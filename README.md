@@ -1,4 +1,4 @@
-# 🍽️ CraveNest — Restaurant App FULL STACK (ALL assignments)
+# 🍽️ CraveNest — Restaurant App (semester project & ALL assignments)
 
 CraveNest is a restaurant application developed using React Native (Expo), Node.js, Express.js, and MongoDB. The application allows customers to explore food items, browse different food categories, manage their favorites, add items to their cart, and place food orders. It also includes table reservation functionality and a backend API for managing restaurant data.
 
@@ -250,3 +250,110 @@ Suggested testing sequence:
 ## 💳 Payment Information
 
 Selecting a payment method does not itself process an online transaction. Integration with a supported payment gateway is required for real card, Easypaisa, or JazzCash payments. Cash on Delivery can be supported as a separate payment option.
+
+
+
+
+
+# Assignment 3 – PandoraPortal
+
+## Project Introduction
+
+The third assignment focused on identifying a real-world business problem, proposing a digital solution, and developing a mobile application to solve that problem.
+
+**PandoraPortal** is a mobile application developed to manage shops and members associated with a traders' association. It provides a centralized platform for shop information, membership applications, organization management, and administrative activities.
+
+## Project Overview
+
+PandoraPortal helps digitize the management of shops and association members. It allows users to register accounts and submit membership applications, while the Super Admin can manage organizations, review applications, and appoint association management.
+
+## Main Features
+
+- **User Authentication:** Secure registration and login.
+- **Email Verification:** Email verification for user accounts.
+- **Profile Management:** Manage personal profile information.
+- **Profile Photo:** Upload, change, and remove profile pictures.
+- **Organization Management:** Create and manage association records.
+- **Membership Applications:** Submit applications with personal and shop details.
+- **Application Review:** Approve or reject membership applications.
+- **Management Appointment:** Assign or change the Head and Secretary.
+- **Member Management:** Manage approved members and their roles.
+- **Shop Information:** Maintain shop names, numbers, categories, and addresses.
+- **Account Status:** Support active, suspended, and deactivated accounts.
+- **Audit Logs:** Record important administrative activities.
+- **Role-Based Access:** Manage access according to user roles.
+
+## User Roles
+
+- **Super Admin:** Manages organizations, applications, and management appointments.
+- **Head / President:** Association leadership.
+- **Secretary:** Handles assigned administrative responsibilities.
+- **Treasurer:** Financial management responsibilities.
+- **Committee Member:** Performs assigned committee duties.
+- **Member:** Accesses available membership services.
+
+## Technologies Used
+
+### Frontend
+- React Native
+- Expo SDK 58
+- TypeScript
+- Expo Router
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JSON Web Token (JWT).
+
+
+# 📌 Assignment 4 – International Freelancing Platforms
+
+---
+
+## 📖 Introduction
+
+The purpose of this assignment was to explore international freelancing platforms and understand how professional profiles are created and managed. The assignment helped us learn how freelancers connect with clients and find online work opportunities.
+
+---
+
+## 🌐 Freelancing Platforms
+
+The following four platforms were selected:
+
+1. **GoLance** – [https://golance.com/](https://golance.com/)
+2. **LinkedIn** – [https://www.linkedin.com/](https://www.linkedin.com/)
+3. **Fiverr** – [https://www.fiverr.com/](https://www.fiverr.com/)
+4. **Truelancer** – [https://www.freelancer.com/](https://www.freelancer.com/)       5.**Freelancer.com** – [https://www.freelancer.com/](https://www.freelancer.com/)
+## 📝 Activities Performed
+
+- Registered and explored freelancing platforms.
+- Created professional accounts and profiles.
+- Added educational and personal professional information.
+- Added relevant technical skills, including Web Development and Mobile App Development.
+- Explored available freelancing opportunities.
+- Learned how freelancers connect with clients.
+- Explored different platform features and services.
+- Learned how to present professional skills online.
+
+
+
+## 🔗 Professional Profile Links
+
+- **GoLance:** 
+- **LinkedIn:** [
+- **Fiverr:** 
+- **Truelancer:** 
+
+
+##  Screenshots
+
+Screenshots of the four freelancing profiles are included in this assignment as proof of account creation and profile setup.
+
+
+## 🎯 Conclusion
+
+This assignment helped me understand how international freelancing platforms work, how to create professional profiles, and how to explore online career opportunities in Web Development and Mobile Application Development.
+
+
